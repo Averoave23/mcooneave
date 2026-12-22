@@ -175,7 +175,7 @@ header{background:linear-gradient(115deg,rgba(255,255,255,.075),transparent 32%,
   return smooth(q)
  }
  function draw(timestamp){
-  const ms=timestamp*.68
+  const ms=timestamp*.612
   const f=ease(ms/5000),fx=.004+.003*f,fy=.008-.003*f
   const scale=-(36+22*(1-Math.abs(ms/3500%2-1)))/2
   const lift=-9*ease(ms/3500)
